@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090909"><title>As sete charadas para Jaci</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="challenge-wrap">
+  <a class="back-link" href="index.html">← VOLTAR AO INÍCIO</a>
+  <div class="music-control music-control-inner">
+    <button class="music-button" id="music-toggle" type="button">Ativar o clima ♫</button>
+    <span id="music-status" class="music-status" aria-live="polite">A trilha sonora pode acompanhar esta etapa.</span>
+  </div>
+  <audio id="site-music" src="musica.mp3" preload="auto" loop></audio>
+  <div class="eyebrow">CAPÍTULO <span id="chapter-number">01</span> / 07</div>
+  <h1 id="challenge-title">O começo de tudo</h1><div class="gold-line"></div>
+  <section class="count-card challenge-count"><span class="label" id="challenge-count-label">Esta charada será liberada em</span><div id="challenge-countdown" class="countdown">-- : -- : -- : --</div><span class="count-hint">Dias&nbsp;&nbsp; Horas&nbsp;&nbsp; Min&nbsp;&nbsp; Seg</span></section>
+  <section id="riddle-card" class="riddle-card" hidden><div class="riddle-mark">✦</div><p id="riddle-text" class="riddle-text"></p><form id="answer-form"><label for="answer">Sua resposta</label><input id="answer" autocomplete="off" placeholder="Digite sua resposta..." required><button class="gold-button" type="submit">CONFIRMAR RESPOSTA</button></form><p id="feedback" class="feedback" aria-live="polite"></p><div id="digit-reveal" class="digit-reveal" hidden><span>SEU NÚMERO É</span><strong id="revealed-digit"></strong><p>Guarde este número. Ele não será exibido novamente.</p><button id="continue-button" class="text-button" type="button">Continuar →</button></div></section>
+  <section id="waiting-card" class="waiting-card" hidden><div class="riddle-mark">✧</div><h2 id="waiting-title">Ainda não chegou a hora.</h2><p id="waiting-text">A próxima etapa será revelada no momento certo.</p></section>
+  <section id="finished-card" class="waiting-card" hidden><div class="riddle-mark">✦</div><h2>As sete charadas foram concluídas.</h2><p>Você chegou ao fim desta jornada. A surpresa estará disponível quando o cronômetro terminar.</p><div id="video-countdown" class="countdown">-- : -- : -- : --</div><button id="video-button" class="gold-button" hidden>DESBLOQUEAR A SURPRESA →</button><div id="video-lock" class="video-lock" hidden><label for="video-password">Digite a senha formada pelos sete números</label><input id="video-password" type="password" inputmode="numeric" placeholder="Senha"><button id="unlock-video" class="gold-button">DESBLOQUEAR VÍDEO</button><p id="video-feedback" class="feedback"></p></div><video id="final-video" controls playsinline hidden></video></section>
+  <footer>Uma etapa de cada vez. Sem pressa.</footer>
+</main><script src="music.js"></script><script src="config.js"></script><script src="script.js"></script></body></html>

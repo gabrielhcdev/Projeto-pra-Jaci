@@ -1,0 +1,29 @@
+PROJETO Y — SITE DE SETE CHARADAS
+
+ARQUIVOS
+- index.html: página inicial com fotografia e cronômetro.
+- charada.html: sete charadas, liberação por data e desbloqueio do vídeo.
+- style.css: visual preto e dourado.
+- config.js: textos, respostas, números, datas e senha.
+- script.js: lógica do site.
+
+ANTES DE PUBLICAR
+1. A fotografia já está incluída na pasta como foto.webp. Para trocar, substitua esse arquivo mantendo o mesmo nome.
+2. Coloque o vídeo final na pasta e nomeie-o video.mp4 (ou altere videoFile em config.js).
+3. Abra config.js e ajuste os textos, respostas, números e datas das charadas 3 a 7, além da data de liberação do vídeo.
+4. A senha em videoPassword deve ser a sequência dos sete números, na ordem das charadas. No exemplo, 2417395.
+5. Publique a pasta em um serviço de hospedagem estática, mantendo todos os arquivos juntos.
+
+IMPORTANTE SOBRE O PROGRESSO E A PROTEÇÃO
+O progresso fica salvo no localStorage do navegador e dispositivo usado. Se a pessoa limpar os dados do navegador ou trocar de dispositivo, o progresso não será transferido. Cada número é mostrado uma vez após a resposta correta e não aparece novamente na interface.
+Como este é um site estático em HTML/JS, a senha e o vídeo não têm proteção forte contra alguém que saiba inspecionar os arquivos do site. Para uma surpresa casual, o fluxo funciona; para segurança real, seria necessário um servidor com autenticação.
+
+DATAS JÁ CONFIGURADAS
+- Charada 1: 01/01/2027 às 01:00 (horário de Brasília)
+- Charada 2: 04/01/2027 às 08:00 (horário de Brasília)
+As datas das charadas 3 a 7 e do vídeo são exemplos editáveis em config.js.
+
+
+MÚSICA DE FUNDO
+Coloque o arquivo de áudio da música escolhida na mesma pasta deste site e nomeie-o exatamente como: musica.mp3
+A reprodução começa quando a visitante toca em “Ativar o clima”. Ao navegar para charada.html, o site tenta continuar a música do ponto salvo. Alguns navegadores podem exigir um novo toque após a mudança de página por causa das regras de reprodução automática.
